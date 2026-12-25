@@ -1,5 +1,5 @@
 # PIB em Capão Redondo
-Um simples site para minha igreja.
+Um simples site para a Primeira Igreja Batista em Capão Redondo, São Paulo, SP.
 
 
 <p align="center">
